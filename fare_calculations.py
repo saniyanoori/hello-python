@@ -13,6 +13,9 @@ def calculate_fare(age):
     elif age >= 60:
         return 280
 
+    elif age == 50:
+        return 350*0.90
+
     else:
         return 350
 
