@@ -14,7 +14,7 @@ def calculate_fare(age):
         return 280
 
     else:
-        return 400
+        return 350
 
 def read_age():
     while True:
