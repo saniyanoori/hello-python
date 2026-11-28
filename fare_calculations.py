@@ -10,11 +10,15 @@ def calculate_fare(age):
     elif age < 18:
         return 200
 
+    elif age == 50:
+        return 400*0.90
+
     elif age >= 60:
         return 280
 
+
     else:
-        return 350
+        return 400
 
 def read_age():
     while True:
